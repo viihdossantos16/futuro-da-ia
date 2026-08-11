@@ -1,0 +1,103 @@
+/* Estilos Globais e Tema Dark / Cyberpunk */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #0d1117;
+  color: #c9d1d9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.card {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 600px;
+  padding: 30px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+  color: #58a6ff;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: #8b949e;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+/* Indicador de Progresso / Indicadores */
+.status-container {
+  display: flex;
+  justify-content: space-between;
+  background-color: #21262d;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  font-size: 0.9rem;
+}
+
+.status-item span {
+  font-weight: bold;
+  color: #79c0ff;
+}
+
+/* Área do Texto */
+.story-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  min-height: 80px;
+}
+
+/* Botões de Escolha */
+.options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn {
+  background-color: #21262d;
+  color: #c9d1d9;
+  border: 1px solid #30363d;
+  padding: 14px 18px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #1f6feb;
+  color: #ffffff;
+  border-color: #58a6ff;
+}
+
+.btn-restart {
+  background-color: #238636;
+  color: #ffffff;
+  border: none;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.btn-restart:hover {
+  background-color: #2ea043;
+}
